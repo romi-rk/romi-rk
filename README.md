@@ -6,7 +6,7 @@ I'm upskilling myself by working on projects across CFD, VR/AR, autonomous syste
 
 🗂️ What's here
 
-* 🦾 [01-elliptical-gear-AM](https://github.com/romi-rk/01-elliptical-gear-AM): a parametric Lua script that generates an elliptical gear pair for additive manufacturing.
+* 🦾 [01-am-elliptical-gear](https://github.com/romi-rk/01-elliptical-gear-AM): a parametric Lua script that generates an elliptical gear pair for additive manufacturing.
 * 🚗 [02-av-pedestrian-edge-case-testing](https://github.com/romi-rk/02-av-pedestrian-edge-case-testing): research on testing autonomous vehicle pedestrian detection under critical edge conditions.
 * 🥽 [03-cvar-vr-driving-simulator](https://github.com/romi-rk/03-cvar-vr-driving-simulator): a VR driving simulator built to recreate Euro NCAP pedestrian AEB test scenarios.
 * 🎙️ [04-electrodynamic-microphone](https://github.com/romi-rk/04-electrodynamic-microphone): a study of electrodynamic microphones plus a MATLAB simulation of a microphone diaphragm's response.
