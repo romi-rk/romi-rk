@@ -1,6 +1,6 @@
 Hi, I'm Romi 👋
 
-I'm upskilling myself by working on projects across CFD, VR/AR, autonomous systems, mechatronics, additive manufacturing, and CAD, and uploading them here as I go. This repo is a running collection of that work: course case studies and personal practice projects, each in its own folder with a README explaining what it is and what I built.
+I'm upskilling myself by working on projects across CFD, FEA, VR/AR, autonomous systems, mechatronics, additive manufacturing, and CAD, and uploading them here as I go. This repo is a running collection of that work: course case studies and personal practice projects, each in its own folder with a README explaining what it is and what I built.
 
 📫 Reach me at [romikukadiya@gmail.com](mailto:romikukadiya@gmail.com).
 
@@ -13,5 +13,6 @@ I'm upskilling myself by working on projects across CFD, VR/AR, autonomous syste
 * 🌀 [05-cfd-dfg-cylinder-benchmark](https://github.com/romi-rk/05-cfd-dfg-cylinder-benchmark): a CFD validation study, flow past a cylinder solved in both OpenFOAM and Ansys Fluent, checked against published reference values with a mesh convergence study in each.
 * 🚙 [06-anpr-license-plate-recognition](https://github.com/romi-rk/06-anpr-license-plate-recognition): a full license plate detection and recognition pipeline for traffic footage, using a custom trained YOLO26 detector, SORT tracking, and EasyOCR, achieving 63% exact plate read accuracy on real UK highway video.
 * 🤖 [07-ros2-franka-panda-color-sorting](https://github.com/romi-rk/07-ros2-franka-panda-color-sorting): a ROS 2 pick and place system on the Franka Emika Panda arm, combining OpenCV color detection, MoveIt 2 motion planning, and Gazebo simulation, with Docker support for one command setup.
+* 🔩 [08-preloaded-bracket-modal](https://github.com/romi-rk/08-preloaded-bracket-modal): a vibration study of a preloaded bolted aluminium bracket in Ansys, covering prestressed modal sweeps of preload, friction and hole clearance, a harmonic response checked against hand calculations, and a cross check in a reduced Abaqus model with nonlinear shock runs that show when the joint starts to slip.
 
 🌱 More to come as I keep learning and building.
